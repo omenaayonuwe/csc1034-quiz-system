@@ -1,0 +1,7 @@
+text,a,b,c,d,answers,marks_per_answer,topic,last_attempt
+What is 1+1?,11,2,1,10,b,1,Maths,False
+What is 3*3?,6,9,33,12,b,2,Maths,True
+Which of these are prime numbers?,2,4,7,9,a;c,2,Maths,True
+In which year did WW2 end?,1918,1945,1939,1950,b,3,History,False
+Who was the first UK prime minister?,Robert Walpole,Winston Churchill,William Pitt,Margaret Thatcher,a,2,History,False
+Which of these are planets?,Mars,Pluto,Venus,Moon,a;c,1,Science,True
